@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakdog</title>
+</head>
+
+<style>
+    .top {
+        text-align: center;
+        background-color: #ffebef; 
+        padding: 20px; 
+        border-radius: 10px;
+    }
+    .valintine {
+        color: #ff4d6d;
+    }
+    .like-me {
+        color: #666;
+    }
+    .button-yes {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 20px; 
+        border: none;
+        border-radius: 5px;
+        margin: 10px;
+        cursor: pointer;
+    }
+    .button-no {
+        background-color: #f44336; 
+        color: white;
+        padding: 10px 20px;
+        border: none; 
+        border-radius: 5px; 
+        margin: 10px;
+        cursor: pointer;
+    }
+</style>
+<body>
+    <div>
+       <div class="top">
+        <h1 class="valentine">Happy Valentine's Day! 💘</h1>
+
+        <p class="like-me">Do you like me? 🤔</p>
+
+        <button class="button-yes" id="yesBtn">Yes 😍</button>
+        <button class="button-no" id="noBtn">No 😢</button>
+        <p id="message"></p>
+    </div>
+
+<script>
+  const noBtn = document.getElementById('noBtn');
+  const yesBtn = document.getElementById('yesBtn');
+  const message = document.getElementById('message');
+
+  noBtn.addEventListener('mouseover', () => {
+    noBtn.style.position = 'absolute';
+    noBtn.style.top = Math.random() * (window.innerHeight - noBtn.offsetHeight) + 'px';
+    noBtn.style.left = Math.random() * (window.innerWidth - noBtn.offsetWidth) + 'px';
+  });
+
+  yesBtn.addEventListener('click', () => {
+    message.textContent = 'I know you like me too Rue Shi💖';
+    message.style.color = '#ff4d6d';
+  });
+</script>
+
+
+</body>
+</html>
